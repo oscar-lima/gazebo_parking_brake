@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>gazebo_parking_brake</name>
+  <version>0.0.0</version>
+  <description>
+    Gazebo model plugin: a parking brake for a wheeled base. While the base gets no drive command (geometry_msgs/Twist)
+    and stands still, one of its links is held by a fixed joint to the world, as the brakes of a real mobile base hold
+    it; the first command that is not zero releases it. Stops the slow creep of a parked base on ODE's soft wheel
+    contacts. Publishes the brake state. Simulation only.
+  </description>
+  <maintainer email="martin.guenther@dfki.de">Martin Günther</maintainer>
+  <license>BSD</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>gazebo_ros</depend>
+  <depend>geometry_msgs</depend>
+  <depend>roscpp</depend>
+  <depend>std_msgs</depend>
+</package>
